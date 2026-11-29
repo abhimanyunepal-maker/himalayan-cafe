@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Himalayan Cafe | A Taste of Nepal</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background: #f7f1e5;
+            color: #263b2c;
+        }
+
+        /* NAVIGATION */
+
+        header {
+            background: #263b2c;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #d9a77b;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            height: 600px;
+            background:
+                linear-gradient(#14251d99, #14251dcc),
+                url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1600");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 65px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: #ae7049;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: #8d5433;
+        }
+
+        /* ABOUT SECTION */
+
+        .about {
+            padding: 90px 10%;
+            text-align: center;
+        }
+
+        .about h2,
+        .menu h2,
+        .gallery h2,
+        .contact h2 {
+            font-size: 40px;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.9;
+            color: #665d50;
+        }
+
+        /* MENU SECTION */
+
+        .menu {
+            padding: 90px 8%;
+            background: #eee3d1;
+            text-align: center;
+        }
+
+        .menu-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .food {
+            background: #fffaf0;
+            padding-bottom: 25px;
+            overflow: hidden;
+        }
+
+        .food img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .food h3 {
+            margin: 20px 0 10px;
+            font-size: 23px;
+        }
+
+        .food p {
+            color: #665d50;
+        }
+
+        .price {
+            color: #ae7049;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        /* GALLERY */
+
+        .gallery {
+            padding: 90px 8%;
+            text-align: center;
+        }
+
+        .gallery img {
+            width: 30%;
+            height: 230px;
+            object-fit: cover;
+            margin: 10px;
+        }
+
+        /* CONTACT */
+
+        .contact {
+            padding: 90px 20px;
+            background: #263b2c;
+            color: white;
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 15px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #17251d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media (max-width: 650px) {
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 5px;
+                font-size: 12px;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .gallery img {
+                width: 100%;
+                margin: 10px 0;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header>
+
+        <div class="logo">
+            HIMALAYAN CAFÉ
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <h1>A Taste of Nepal</h1>
+
+        <p>Tradition, warmth and unforgettable flavours.</p>
+
+        <a href="#menu" class="btn">
+            Explore Our Menu
+        </a>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section class="about" id="about">
+
+        <h2>Our Story</h2>
+
+        <p>
+            Welcome to Himalayan Café, where traditional
+            Nepali hospitality meets a modern café experience.
+
+            Enjoy delicious food, freshly brewed coffee
+            and the warmth of Nepal in every visit.
+
+            Every cup and every meal is prepared with love.
+        </p>
+
+    </section>
+
+
+    <!-- MENU -->
+
+    <section class="menu" id="menu">
+
+        <h2>Our Special Menu</h2>
+
+        <p>Discover some of our favourites.</p>
+
+        <div class="menu-container">
+
+            <div class="food">
+
+                <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=700" alt="Tea">
+
+                <h3>Masala Chiya</h3>
+
+                <p>Traditional Nepali spiced tea.</p>
+
+                <div class="price">Rs. 80</div>
+
+            </div>
+
+
+            <div class="food">
+
+                <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=700" alt="Momo">
+
+                <h3>Steamed Momo</h3>
+
+                <p>Delicious steamed dumplings.</p>
+
+                <div class="price">Rs. 150</div>
+
+            </div>
+
+
+            <div class="food">
+
+                <img src="https://images.unsplash.com/photo-1603903631889-b5f3ba8b7a2c?w=700" alt="Traditional food">
+
+                <h3>Sel Roti</h3>
+
+                <p>A traditional Nepali favourite.</p>
+
+                <div class="price">Rs. 100</div>
+
+            </div>
+
+        </div>
+
+        <p style="margin-top:25px; font-size:12px;">
+            Demo menu and prices.
+        </p>
+
+    </section>
+
+
+    <!-- GALLERY -->
+
+    <section class="gallery" id="gallery">
+
+        <h2>Our Gallery</h2>
+
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=700" alt="Coffee">
+
+        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=700" alt="Cafe interior">
+
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=700" alt="Coffee preparation">
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+
+        <h2>Visit Us</h2>
+
+        <p>Pokhara, Nepal</p>
+
+        <p>Opening Hours: 8 AM – 8 PM</p>
+
+        <p>Contact: Demo information</p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Pokhara+Nepal"
+           class="btn" target="_blank">
+            Find Our Location
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>HIMALAYAN CAFÉ</h3>
+
+        <p>Tradition in every taste.</p>
+
+        <p>© 2026 Himalayan Café</p>
+
+    </footer>
+
+</body>
+
+</html>
+
+
+
+
